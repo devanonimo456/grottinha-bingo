@@ -179,7 +179,7 @@ export default function Page() {
           <div>
             <div className="flex items-center gap-2">
               <Sparkles className="h-5 w-5 text-emerald-600" aria-hidden />
-              <h1 className="text-2xl font-semibold tracking-tight">Grottinha Bingo Game teste lallaa kmdjfkn</h1>
+              <h1 className="text-2xl font-semibold tracking-tight">Grottinha Bingo Game</h1>
             </div>
             <p className="mt-1 text-sm text-muted-foreground">
               Clique em {'"'}Sortear{'"'} para começar. Complete uma linha, coluna ou diagonal para fazer Bingo!
